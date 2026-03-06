@@ -63,7 +63,7 @@ export default function NavBar() {
                   : "text-gray-700 hover:text-primary-600 hover:bg-gray-50"
                   }`}
               >
-                News & Updates
+                News & Update
               </Link>
               <Link
                 to="/about"
@@ -136,7 +136,7 @@ export default function NavBar() {
                   className="block px-4 py-3 rounded-lg text-base font-semibold text-gray-700 hover:text-primary-600 hover:bg-primary-50 transition-all duration-200"
                   onClick={() => setIsOpen(false)}
                 >
-                  News & Updates
+                  News & Update
                 </Link>
                 <Link
                   to="/about"
